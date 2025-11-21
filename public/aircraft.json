@@ -1,0 +1,42 @@
+[
+  {
+    "code": "A320",
+    "name": "Airbus A320 family",
+    "fatalAccidents": 36,
+    "sinceYear": 1988,
+    "approxFlightsMillions": 180,
+    "note": "One of the most widely used short/medium-haul jet families worldwide."
+  },
+  {
+    "code": "B737NG",
+    "name": "Boeing 737 Next Generation",
+    "fatalAccidents": 25,
+    "sinceYear": 1997,
+    "approxFlightsMillions": 200,
+    "note": "Includes the 737-600/700/800/900 series used heavily by low-cost and network carriers."
+  },
+  {
+    "code": "B777",
+    "name": "Boeing 777",
+    "fatalAccidents": 6,
+    "sinceYear": 1995,
+    "approxFlightsMillions": 30,
+    "note": "Long-haul widebody twin-engine jet with strong overall safety record."
+  },
+  {
+    "code": "A330",
+    "name": "Airbus A330 family",
+    "fatalAccidents": 10,
+    "sinceYear": 1992,
+    "approxFlightsMillions": 40,
+    "note": "Long-haul and high-density medium-haul operations."
+  },
+  {
+    "code": "UPS767",
+    "name": "Boeing 767 Freighter (UPS/others)",
+    "fatalAccidents": 3,
+    "sinceYear": 1995,
+    "approxFlightsMillions": 10,
+    "note": "Cargo-configured Boeing 767 variants used by UPS, FedEx and others."
+  }
+]

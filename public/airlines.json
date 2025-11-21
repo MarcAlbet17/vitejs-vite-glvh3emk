@@ -1,0 +1,82 @@
+[
+  {
+    "iata": "IB",
+    "icao": "IBE",
+    "name": "Iberia",
+    "fatalAccidents": 3,
+    "sinceYear": 1927,
+    "lastFatalYear": 1985,
+    "defaultAircraft": "A320",
+    "note": "Historic Spanish flag carrier; strong safety record in recent decades."
+  },
+  {
+    "iata": "VY",
+    "icao": "VLG",
+    "name": "Vueling",
+    "fatalAccidents": 0,
+    "sinceYear": 2004,
+    "lastFatalYear": null,
+    "defaultAircraft": "A320",
+    "note": "No fatal accidents recorded in major public databases as of 2024."
+  },
+  {
+    "iata": "UX",
+    "icao": "AEA",
+    "name": "Air Europa",
+    "fatalAccidents": 1,
+    "sinceYear": 1986,
+    "lastFatalYear": 1994,
+    "defaultAircraft": "B737NG",
+    "note": "One historical fatal event; none in recent decades."
+  },
+  {
+    "iata": "FR",
+    "icao": "RYR",
+    "name": "Ryanair",
+    "fatalAccidents": 0,
+    "sinceYear": 1985,
+    "lastFatalYear": null,
+    "defaultAircraft": "B737NG",
+    "note": "Large European low-cost carrier with no recorded fatal passenger accidents as of 2024."
+  },
+  {
+    "iata": "LH",
+    "icao": "DLH",
+    "name": "Lufthansa",
+    "fatalAccidents": 2,
+    "sinceYear": 1955,
+    "lastFatalYear": 1993,
+    "defaultAircraft": "A320",
+    "note": "Major European network carrier; very strong modern safety record."
+  },
+  {
+    "iata": "U2",
+    "icao": "EZY",
+    "name": "easyJet",
+    "fatalAccidents": 0,
+    "sinceYear": 1995,
+    "lastFatalYear": null,
+    "defaultAircraft": "A320",
+    "note": "European low-cost carrier with no fatal accidents recorded as of 2024."
+  },
+  {
+    "iata": "DL",
+    "icao": "DAL",
+    "name": "Delta Air Lines",
+    "fatalAccidents": 7,
+    "sinceYear": 1929,
+    "lastFatalYear": 1985,
+    "defaultAircraft": "B737NG",
+    "note": "One of the world's largest airlines; no fatal passenger accidents on mainline jet operations in recent decades."
+  },
+  {
+    "iata": "AF",
+    "icao": "AFR",
+    "name": "Air France",
+    "fatalAccidents": 11,
+    "sinceYear": 1933,
+    "lastFatalYear": 2009,
+    "defaultAircraft": "A330",
+    "note": "Long-haul and European network carrier with a long history and a small number of high-profile events."
+  }
+]

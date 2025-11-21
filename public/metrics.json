@@ -1,0 +1,15 @@
+{
+  "lastFatalDateUtc": "2025-11-04T14:06:00Z",
+
+  "expectedIntervalFlights": 5800000,
+
+  "averageFlightsPerDayCommercial": 111000,
+
+  "fatalRatePerMillionFlights": 0.17,
+
+  "medianWaitDays": 36,
+  "p95WaitDays": 156,
+
+  "source": "IATA 2024 safety data (7 fatal accidents / 40.6M flights)"
+}
+
